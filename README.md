@@ -24,7 +24,7 @@ We set out to investigate the relationship between an ACC teams schedule and the
 
 | What | Where |
 |---|---|
-| Final notebook | 2026_12_18_—_ACC_Reality_Check_—_Capstone.ipynb (https://github.com/elijahschoeniger-cpu/ds2002-acc-reality-check/blob/main/2026-12-18%20%E2%80%94%20ACC%20Reality%20Check%20%E2%80%94%20Capstone.ipynb)|
+| Final notebook | 2026_12_18_—_ACC_Reality_Check_—_Capstone.ipynb (https://github.com/elijahschoeniger-cpu/ds2002-Capstone/blob/main/2026_12_18_%E2%80%94_ACC_Reality_Check_%E2%80%94_Capstone.ipynb)|
 | Live API | [API Link](https://pizzeman.pythonanywhere.com) (docs at `/docs`) |
 | Presentation video (≤ 8 min, every member speaks) | [Presentation Link](https://drive.google.com/file/d/1kgRlm-RnUWTIdVHNA2RbKElh4CuHvW-J/view?usp=sharing) |
 | Slides | [Link to Slides](https://docs.google.com/presentation/d/1Hdb213vNALJriUpx1_3n91E4mY5ZbRM8LBQyNR_un6U/edit?usp=sharing) |
@@ -120,13 +120,3 @@ With another week, we would want to work on automating this program independentl
 
 ## Presentation Link
 Link: https://drive.google.com/file/d/1kgRlm-RnUWTIdVHNA2RbKElh4CuHvW-J/view?usp=sharing
-
-## Submission checklist (due Fri Dec 18, 11:59 pm ET)
-
-- [ ] Rerun the notebook on the 18th (Restart & Run All) so it has the newest games and snapshot, then push with its outputs
-- [ ] `acc.db` from that run committed **and** uploaded to PythonAnywhere, site reloaded
-- [ ] `API_URL` in section 6 set to the live address; chart 4 printed "calling the API at https://…pythonanywhere.com"
-- [ ] Team names in notebook section 0 and in this README; chart 4's author named in section 6
-- [ ] Summary, key findings, and the five reflection answers written; notes blocks deleted
-- [ ] Video recorded, link tested in a private window, pasted here and in notebook section 8
-- [ ] Canvas: repo URL, live API URL, video link
