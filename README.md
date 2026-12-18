@@ -12,7 +12,7 @@
 | Name | GitHub | Role / main contributions |
 |------|--------|---------------------------|
 | Elijah Schoeniger | elijashschoeniger-cpu | Torvik ratings and the name crosswalk |
-| Elijah Schoeniger | elijahschoeniger-cpu | ESPN pulls and box scores |
+| AJ Amos | pizzeman | ESPN pulls and box scores |
 | Elijah Schoeniger | elijahschoeniger-cpu | SQLite schema and the six queries |
 | AJ Amos | pizzeman | The API, plus chart 4 (drawn by someone who did not write the API) |
 
@@ -35,8 +35,8 @@ We set out to investigate the relationship between an ACC teams schedule and the
 |---|---|---|
 | Bart Torvik team ratings (live CSV) | https://barttorvik.com/2027_team_results.csv | Saved snapshots: 2026-12-16, 2026-12-17 (`raw/torvik/torvik_YYYY-MM-DD.csv`) |
 | Bart Torvik daily ratings archive | https://barttorvik.com/timemachine/bundles/2027_team_results_daily.zip | Downloaded 2026-12-17. Used for every day from 2026-11-18 with no saved CSV (28 snapshots) |
-| ESPN scoreboard (JSON) | `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=2&dates=YYYYMMDD&limit=200` | Every date 2026-11-01 through 2026-12-16, pulled 2026-12-17 |
-| ESPN game summary (JSON) | `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=GAME_ID` | 214 finished games, pulled 2026-12-17 |
+| ESPN scoreboard (JSON) | [url](https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=2&dates=YYYYMMDD&limit=200) | Every date 2026-11-01 through 2026-12-16, pulled 2026-12-17 |
+| ESPN game summary (JSON) | [url(https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=GAME_ID) | 214 finished games, pulled 2026-12-17 |
 
 The ESPN raw JSON (~100 MB) is not committed. Section 1 of the notebook rebuilds it from the source. The Torvik snapshots are committed, because a day that was not saved cannot be downloaded again.
 
