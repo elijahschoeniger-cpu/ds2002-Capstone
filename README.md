@@ -118,15 +118,8 @@ AJ - in charge of developing presentation, writing report, and verifying API imp
 
 With another week, we would want to work on automating this program independently of Jupyter notebook. Discussed above, ideally we'd move the project to a separate Python script with unlimited access to Torvik data. In this way, the csv does not need to be downloaded manually from the Internet.
 
-## Presentation outline (≤ 8 minutes, every member speaks)
-
-| Part | Time | Speaker | One-sentence claim with its number |
-|---|---|---|---|
-| The question | 0.5 min | AJ Amos | How accurate are ACC records at predicting Division 1 skill? |
-| Data and pipeline, plus one decision you can defend | 1.5 min | AJ Amos | Chose to standardize team name and timezone. |
-| Findings, Q1 to Q6 | 4 min | Elijah Schoeniger | ACC records only loosely track skill (correlation 0.56 between win % and efficiency margin): Pittsburgh is 11-1 and 1st in win % but 13th in efficiency. |
-| Live API call | 1 min | AJ Amos |  |
-| What broke | 1 min | Elijah Schoeniger | ESPN and Torvik didn't line up cleanly: ESPN includes non-D1 teams, one game's player points didn't sum to the team score, and we archived 6,205 preseason rows. |
+## Presentation Link
+Link: https://drive.google.com/file/d/1kgRlm-RnUWTIdVHNA2RbKElh4CuHvW-J/view?usp=sharing
 
 ## Submission checklist (due Fri Dec 18, 11:59 pm ET)
 
