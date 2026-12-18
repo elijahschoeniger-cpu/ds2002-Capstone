@@ -45,8 +45,7 @@ The ESPN raw JSON (~100 MB) is not committed. Section 1 of the notebook rebuilds
 1. Open `2026-12-18 — ACC Reality Check — Capstone.ipynb` in Colab, Kaggle, or Jupyter, with this repository as the working folder. In Colab, clone the repo or mount Drive first, and keep `raw/` and `acc.db` in Drive.
 2. **Kernel → Restart and run all.** The first run downloads every scoreboard and box score (about 3 minutes). Later runs read `raw/` and finish in seconds.
 3. Torvik refuses requests from Colab. If the download cell says so, open the CSV in a browser, save it as `raw/torvik/torvik_<today>.csv`, and rerun.
-4. The load uses `INSERT OR REPLACE` on primary keys, so rerunning on a later day adds the new games and the new snapshot without duplicates. The notebook prints the row counts after two loads to show this.
-5. Section 6 calls the live API at `API_URL`. Set it to your PythonAnywhere address, or set the environment variable `ACC_API_URL`. If the live site doesn't answer, the cell starts `api/main.py` locally and says so.
+4. Section 6 calls the live API at `API_URL`. Set it to your PythonAnywhere address.
 
 Requirements: `pandas`, `matplotlib`, `requests`, `fastapi`, and `uvicorn` (the last two only for the local API fallback).
 
