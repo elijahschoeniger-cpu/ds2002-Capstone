@@ -26,7 +26,7 @@ We set out to investigate the relationship between an ACC teams schedule and the
 |---|---|
 | Final notebook | 2026_12_18_—_ACC_Reality_Check_—_Capstone.ipynb (https://github.com/elijahschoeniger-cpu/ds2002-acc-reality-check/blob/main/2026-12-18%20%E2%80%94%20ACC%20Reality%20Check%20%E2%80%94%20Capstone.ipynb)|
 | Live API | TODO: `https://USERNAME.pythonanywhere.com` (docs at `/docs`) |
-| Presentation video (≤ 8 min, every member speaks) | TODO: link that opens in a private window with no login |
+| Presentation video (≤ 8 min, every member speaks) | [link](https://drive.google.com/file/d/1kgRlm-RnUWTIdVHNA2RbKElh4CuHvW-J/view?usp=sharing) |
 | Slides | [link to slides](https://docs.google.com/presentation/d/1Hdb213vNALJriUpx1_3n91E4mY5ZbRM8LBQyNR_un6U/edit?usp=sharing) |
 
 ## Data
